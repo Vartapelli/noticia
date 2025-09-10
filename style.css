@@ -1,0 +1,155 @@
+@font-face {
+    font-family: 'o';
+    src: url(CFSecondSonPERSONAL-Regular.ttf);
+}
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+h2{
+    text-align: center;
+}
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.2s ease;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #ffd700;
+    transform: scale(1.05);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    margin-left: 2rem;
+}
+
+.search-bar input {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    width: 220px;
+}
+
+.search-bar button {
+    padding: 0.5rem 1rem;
+    background-color: white;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #facc15;
+}
+
+/* --- Notícias --- */
+#noticias {
+    max-width: 1200px;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 1rem;
+}
+
+.noticia-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.noticia-card:hover {
+    transform: translateY(-5px);
+}
+
+.noticia-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.noticia-card h2 {
+    font-size: 1.3rem;
+    margin: 1rem;
+    color: #1e3a8a;
+}
+
+.noticia-card p {
+    margin: 0 1rem 1rem;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.noticia-card a {
+    display: inline-block;
+    margin: 0 1rem 1rem;
+    padding: 0.5rem 1rem;
+    background: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.noticia-card a:hover {
+    background: #2563eb;
+}
+
+/* --- Footer --- */
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+h1{
+    font-family: '0'
+}
